@@ -45,6 +45,8 @@ Ein grüner Haken heisst: Die neue Version ist online. Ein rotes Kreuz: Klick da
 Siehst du trotz grünem Haken noch die alte Version, hat der Browser sie zwischengespeichert (bis zu 10 Minuten):
 mit `Ctrl+Shift+R` neu laden oder die Seite in einem privaten Fenster öffnen.
 
+Der Workflow baut ausserdem einen Besucherzähler ein (GoatCounter, ohne Cookies). Gezählt werden nur Aufrufe der Spielseite.
+
 ## Tutorial: So entsteht das Spiel
 
 Im Ordner [`tutorial/`](tutorial/) liegen vier kleine Programme. Sie bauen das Spiel Schritt für Schritt auf,

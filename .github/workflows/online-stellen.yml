@@ -35,6 +35,12 @@ jobs:
       - name: Spiel für den Browser bauen
         run: python -m pygbag --build --title "${{ github.event.repository.name }}" spiel
 
+      # Zählt die Aufrufe der Spielseite ohne Cookies: https://nksa.goatcounter.com
+      - name: Besucherzähler einbauen
+        run: |
+          sed -i 's|</head>|<script data-goatcounter="https://nksa.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>\n</head>|' spiel/build/web/index.html
+          grep -q goatcounter spiel/build/web/index.html
+
       - name: Ergebnis hochladen
         uses: actions/upload-pages-artifact@v5
         with:
